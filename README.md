@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="images/banner-dark.svg">
-  <img alt="Dennis Kolpatzki: Oracle databases, Linux and homelab automation" src="images/banner-light.svg" width="100%">
+  <img alt="Dennis: Oracle databases, Linux and homelab automation" src="images/banner-light.svg" width="100%">
 </picture>
 
 I build tools for the systems I run: Oracle databases, Linux servers and a homelab with Unraid and OPNsense. What turns out to be useful ends up here.
