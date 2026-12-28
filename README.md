@@ -19,6 +19,4 @@ Several of these projects were built with the help of AI tools.
 
 ## Contact
 
-Articles on Oracle, automation and IT are on my blog: **[kolpatzki.de](https://kolpatzki.de)**
-
 Found a bug or have an idea? Open an issue in the project it belongs to.
